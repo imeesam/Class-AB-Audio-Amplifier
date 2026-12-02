@@ -12,7 +12,7 @@ This project details the design and analysis of a Class AB audio amplifier that 
 
 Circuit schematic diagram:
 
-<img src="images/circuit diagram.png" alt="Class AB Amplifier Circuit Diagram" width="500">
+<img src="/images/circuit diagram.png" alt="Class AB Amplifier Circuit Diagram" width="500">
 
 ## Key Advantages
 
@@ -42,7 +42,7 @@ The Class AB amplifier uses two transistors that conduct **more than half but le
 - Avoids the crossover distortion characteristic of Class B
 - Provides a practical compromise for high-quality audio
 
-<img src="images/hardware implementation.png" alt="Hardware Implementation Photo" width="500">
+<img src="/images/hardware implementation.png" alt="Hardware Implementation Photo" width="500">
 
 ## Performance Specifications
 
@@ -62,7 +62,7 @@ The amplifier delivers **1.5W** to an **8Ω** load with **±9V** supplies:
 - **Consistent performance**: No roll-off or peaking within the audio range
 - **Reliable sound reproduction**: Ensures accurate audio playback
 
-<img src="images/waveform.png" alt="Output Waveform" width="500">
+<img src="/images/waveform.png" alt="Output Waveform" width="500">
 
 ## Getting Started
 
